@@ -11,5 +11,5 @@
     {"label": "DATA & INTEGRATIONS", "line1": "PostgreSQL | MySQL | Redis", "line2": "REST APIs"},
     {"label": "INFRASTRUCTURE", "line1": "Linux | Docker | Nginx | K8s | AWS | GCP | AZURE", "line2": "Git | VCS"}
   ],
-  "include_private": true
+  "include_private": false
 }
