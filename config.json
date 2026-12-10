@@ -1,15 +1,15 @@
 {
   "profile": {
     "name": "Benjamin Ikeh",
-    "title": "Senior Software Engineer & Architect",
-    "eyebrow": "SOFTWARE ENGINEERING",
-    "tagline": "Scalable and consistent software & Architecture. Long-term value.",
-    "specialties": "APPLICATIONS  |  APIs  |  DATABASES  |  INFRASTRUCTURE"
+    "title": "Software Engineer & Solutions Architect",
+    "eyebrow": "BUILDING FOR THE LONG RUN",
+    "tagline": "Thoughtful systems. Practical architecture. Lasting impact.",
+    "specialties": "APPLICATIONS  •  APIs  •  CLOUD  •  DATA"
   },
   "stack": [
-    {"label": "APPLICATIONS", "line1": "Typescript | JavaScript | Python", "line2": ""},
-    {"label": "DATA & INTEGRATIONS", "line1": "PostgreSQL | MySQL | Redis", "line2": "REST APIs"},
-    {"label": "INFRASTRUCTURE", "line1": "Linux | Docker | Nginx | K8s | AWS | GCP | AZURE", "line2": "Git | VCS"}
+    {"label": "APPLICATIONS", "line1": "TypeScript | JavaScript", "line2": "Python"},
+    {"label": "DATA & APIs", "line1": "PostgreSQL | MySQL | Redis", "line2": "REST | Integrations"},
+    {"label": "PLATFORM", "line1": "Linux | Docker | Kubernetes", "line2": "AWS | GCP | Azure"}
   ],
   "include_private": false
 }

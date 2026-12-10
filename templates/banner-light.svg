@@ -1,10 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
 <title id="title">{{NAME}}</title><desc id="desc">{{TITLE}}</desc>
 <defs><clipPath id="frame"><rect width="960" height="270" rx="8"/></clipPath></defs>
-<g clip-path="url(#frame)"><rect width="960" height="270" fill="#f0f7f7"/>
-<path d="M786 0H960V270H618Z" fill="#203B4E" opacity=".055"/><path d="M870 0H960V270H702Z" fill="#07BAB9" opacity=".13"/><path d="M950 0H960V270H782Z" fill="#07BAB9" opacity=".24"/>
-<g font-family="Arial,Helvetica,sans-serif"><rect x="44" y="36" width="35" height="3" fill="#07BAB9"/><text x="44" y="61" fill="#506574" font-size="12" letter-spacing="2.4">{{EYEBROW}}</text>
-<text x="42" y="116" fill="#203B4E" font-size="46" font-weight="600" letter-spacing="-1">{{NAME}}</text>
-<text x="44" y="150" fill="#203B4E" font-size="22">{{TITLE}}</text>
-<text x="44" y="190" fill="#506574" font-size="16">{{TAGLINE}}</text>
-<text x="44" y="238" fill="#506574" font-size="13" letter-spacing=".7">{{SPECIALTIES}}</text></g></g></svg>
+<g clip-path="url(#frame)"><rect width="960" height="270" fill="#f7faf9"/>
+<path d="M610 0H960V270H738Z" fill="#07BAB9" opacity=".07"/>
+<path d="M760 0H960V270H842Z" fill="#07BAB9" opacity=".12"/>
+<circle cx="862" cy="82" r="118" fill="none" stroke="#203B4E" stroke-width="1" opacity=".10"/>
+<circle cx="862" cy="82" r="82" fill="none" stroke="#203B4E" stroke-width="1" opacity=".12"/>
+<circle cx="862" cy="82" r="46" fill="#07BAB9" opacity=".12"/>
+<path d="M44 206H916" stroke="#d2d8dc"/><g fill="#07BAB9" opacity=".9">
+<circle cx="804" cy="82" r="3"/><circle cx="862" cy="82" r="3"/><circle cx="920" cy="82" r="3"/>
+<circle cx="862" cy="24" r="3"/><circle cx="862" cy="140" r="3"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><rect x="44" y="36" width="35" height="3" fill="#07BAB9"/><text x="44" y="61" fill="#087f7e" font-size="12" letter-spacing="2.4">{{EYEBROW}}</text>
+<text x="42" y="116" fill="#203B4E" font-size="46" font-weight="700" letter-spacing="-1">{{NAME}}</text>
+<text x="44" y="150" fill="#506574" font-size="22">{{TITLE}}</text>
+<text x="44" y="190" fill="#203B4E" font-size="16">{{TAGLINE}}</text>
+<text x="44" y="238" fill="#087f7e" font-size="13" letter-spacing=".7">{{SPECIALTIES}}</text></g></g></svg>

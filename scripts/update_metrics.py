@@ -320,7 +320,8 @@ def write_assets(variants):
     with TemporaryDirectory(dir=assets, prefix=".profile-studio-") as directory:
         staging = Path(directory)
         for name, svg in variants.items():
-            (staging / name).write_text(svg, encoding="utf-8", newline="\n")
+            with (staging / name).open("w", encoding="utf-8", newline="\n") as output:
+                output.write(svg)
         for name in variants:
             (staging / name).replace(assets / name)
 
